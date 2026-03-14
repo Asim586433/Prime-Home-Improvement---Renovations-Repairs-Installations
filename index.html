@@ -3,465 +3,1894 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Prime Home Improvement | Renovations · Repairs · Installations</title>
-  <!-- SEO meta -->
-  <meta name="description" content="Prime Home Improvement: trusted local contractor for kitchen remodeling, bathroom remodeling, flooring, electrical & plumbing repairs. Free quotes.">
-  <meta name="keywords" content="home improvement services, home renovation contractor, kitchen remodeling, bathroom remodeling, local home repair services">
+  <title>Prime Home Improvement | Professional Renovations & Repairs</title>
+  <!-- SEO Meta -->
+  <meta name="description" content="Prime Home Improvement: Trusted home renovation contractor serving Milwaukee. Kitchen remodeling, bathroom remodeling, flooring, electrical & plumbing repairs. Free quotes.">
+  <meta name="keywords" content="home improvement services, home renovation contractor, kitchen remodeling, bathroom remodeling, local home repair services, milwaukee contractor">
   <meta name="author" content="Prime Home Improvement">
   <!-- Open Graph -->
   <meta property="og:title" content="Prime Home Improvement - Quality Renovations">
   <meta property="og:type" content="website">
-  <meta property="og:url" content="#">
-  <meta property="og:image" content="https://placehold.co/1200x630/1e3a5f/white?text=Prime+Home">
-  <!-- Font & icons (fast, system fonts) -->
+  <meta property="og:url" content="https://primehomeimprovement.com">
+  <meta property="og:image" content="https://placehold.co/1200x630/0b4f6c/white?text=Prime+Home+Improvement">
+  <!-- Fonts & Icons -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400;14..32,500;14..32,600;14..32,700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
   <style>
-    /* RESET & VARIABLES – fast, clean, trust colours */
+    /* Reset & Variables */
     * {
       margin: 0;
       padding: 0;
       box-sizing: border-box;
     }
+    
     :root {
-      --primary: #0b4f6c;      /* deep blue trust */
+      --primary: #0b4f6c;
+      --primary-dark: #083b4f;
       --primary-light: #1e7a9e;
-      --accent: #2a9d8f;       /* subtle teal accent */
+      --accent: #2a9d8f;
+      --accent-light: #e6f3f1;
       --gray-bg: #f8fafc;
       --gray-light: #eef2f6;
+      --gray-medium: #cbd5e1;
       --text-dark: #1e293b;
       --text-muted: #475569;
       --white: #ffffff;
-      --shadow: 0 10px 25px -5px rgba(0,0,0,0.05), 0 8px 10px -6px rgba(0,0,0,0.02);
+      --shadow-sm: 0 4px 6px -1px rgba(0,0,0,0.1);
+      --shadow-md: 0 10px 25px -5px rgba(0,0,0,0.1);
+      --shadow-lg: 0 20px 40px -15px rgba(0,0,0,0.15);
       --border: #e2e8f0;
-      --fast-transition: all 0.2s ease;
+      --success: #10b981;
+      --warning: #f59e0b;
+      --transition: all 0.3s ease;
     }
+    
     body {
       font-family: 'Inter', system-ui, -apple-system, sans-serif;
       background: var(--white);
       color: var(--text-dark);
-      line-height: 1.5;
+      line-height: 1.6;
     }
-    /* typography */
-    h1, h2, h3 {
-      font-weight: 600;
+    
+    /* Typography */
+    h1, h2, h3, h4 {
+      font-weight: 700;
       letter-spacing: -0.02em;
+      line-height: 1.2;
     }
-    h1 { font-size: clamp(2.2rem, 6vw, 3.2rem); line-height: 1.2; }
-    h2 { font-size: clamp(1.8rem, 4vw, 2.4rem); margin-bottom: 1.5rem; }
-    h3 { font-size: 1.4rem; margin-bottom: 0.75rem; }
-    p { color: var(--text-muted); }
+    
+    h1 { font-size: clamp(2.5rem, 6vw, 3.8rem); }
+    h2 { font-size: clamp(2rem, 4vw, 2.8rem); margin-bottom: 2rem; }
+    h3 { font-size: 1.5rem; margin-bottom: 1rem; }
+    h4 { font-size: 1.2rem; margin-bottom: 0.75rem; color: var(--primary); }
+    
+    p { color: var(--text-muted); margin-bottom: 1rem; }
+    
     .container {
       max-width: 1280px;
       margin: 0 auto;
-      padding: 0 1.5rem;
+      padding: 0 2rem;
     }
-    /* buttons */
+    
+    /* Buttons */
     .btn {
       display: inline-block;
       background: var(--primary);
       color: white;
       font-weight: 600;
-      padding: 0.9rem 2rem;
-      border-radius: 40px;
+      padding: 1rem 2.5rem;
+      border-radius: 50px;
       text-decoration: none;
-      transition: var(--fast-transition);
+      transition: var(--transition);
       border: none;
       cursor: pointer;
-      box-shadow: 0 4px 6px -2px rgba(0,40,80,0.15);
+      font-size: 1rem;
+      box-shadow: var(--shadow-sm);
     }
+    
     .btn:hover {
       background: var(--primary-light);
-      transform: scale(1.02);
+      transform: translateY(-2px);
+      box-shadow: var(--shadow-md);
     }
+    
     .btn-outline {
       background: transparent;
       color: var(--primary);
       border: 2px solid var(--primary);
       box-shadow: none;
     }
+    
     .btn-outline:hover {
       background: var(--primary);
       color: white;
+      transform: translateY(-2px);
     }
-    /* header / nav */
+    
+    .btn-light {
+      background: white;
+      color: var(--primary);
+    }
+    
+    .btn-light:hover {
+      background: var(--gray-light);
+      color: var(--primary-dark);
+    }
+    
+    /* Navigation */
     .navbar {
       background: var(--white);
       padding: 1rem 0;
       position: sticky;
       top: 0;
-      z-index: 50;
-      border-bottom: 1px solid var(--border);
+      z-index: 1000;
+      box-shadow: var(--shadow-sm);
     }
+    
     .nav-container {
       display: flex;
       justify-content: space-between;
       align-items: center;
     }
+    
     .logo {
-      font-size: 1.8rem;
-      font-weight: 700;
+      font-size: 2rem;
+      font-weight: 800;
       color: var(--primary);
       text-decoration: none;
+      letter-spacing: -0.02em;
     }
+    
+    .logo span {
+      color: var(--accent);
+    }
+    
     .nav-links {
       display: flex;
-      gap: 2rem;
-      font-weight: 500;
+      gap: 2.5rem;
+      align-items: center;
     }
+    
     .nav-links a {
       text-decoration: none;
       color: var(--text-dark);
-      transition: color 0.1s;
+      font-weight: 500;
+      transition: var(--transition);
+      position: relative;
     }
-    .nav-links a:hover { color: var(--primary); }
+    
+    .nav-links a:hover {
+      color: var(--primary);
+    }
+    
+    .nav-links a.active {
+      color: var(--primary);
+      font-weight: 600;
+    }
+    
+    .nav-links a.active::after {
+      content: '';
+      position: absolute;
+      bottom: -4px;
+      left: 0;
+      width: 100%;
+      height: 2px;
+      background: var(--primary);
+      border-radius: 2px;
+    }
+    
+    .mobile-menu-btn {
+      display: none;
+      font-size: 1.8rem;
+      background: none;
+      border: none;
+      color: var(--primary);
+      cursor: pointer;
+    }
+    
+    /* Mobile Menu */
     .mobile-menu {
       display: none;
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: var(--white);
+      z-index: 2000;
+      padding: 2rem;
+      flex-direction: column;
+    }
+    
+    .mobile-menu.active {
+      display: flex;
+    }
+    
+    .mobile-menu-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 2rem;
+    }
+    
+    .close-menu {
       font-size: 2rem;
       background: none;
       border: none;
       color: var(--primary);
+      cursor: pointer;
     }
-    /* footer */
-    .footer {
-      background: var(--text-dark);
-      color: #ddd;
-      padding: 3rem 0;
-      margin-top: 4rem;
-    }
-    .footer-inner {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(200px,1fr));
-      gap: 2rem;
-    }
-    /* cards & sections */
-    .service-grid, .projects-grid, .testimonials-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
-      gap: 2rem;
-      margin: 2rem 0;
-    }
-    .card {
-      background: var(--white);
-      border-radius: 20px;
-      padding: 1.5rem;
-      box-shadow: var(--shadow);
-      transition: 0.15s;
-      border: 1px solid var(--border);
-    }
-    .card:hover { box-shadow: 0 20px 30px -12px rgba(0,80,120,0.15); }
-    .project-img {
-      width: 100%;
-      height: 200px;
-      object-fit: cover;
-      border-radius: 16px;
-      background: var(--gray-light);
-    }
-    .icon-large {
-      font-size: 2.2rem;
-      color: var(--primary);
-      margin-bottom: 0.8rem;
-    }
-    /* hero */
-    .hero {
-      background: linear-gradient(145deg, #eef2f6 0%, #ffffff 80%);
-      padding: 3rem 0 4rem;
-    }
-    .hero-content {
+    
+    .mobile-nav-links {
       display: flex;
-      align-items: center;
-      gap: 3rem;
-      flex-wrap: wrap;
+      flex-direction: column;
+      gap: 1.5rem;
     }
-    .hero-text { flex: 1 1 350px; }
-    .hero-image {
-      flex: 1 1 300px;
-      background: url('https://placehold.co/800x600/1e3a5f/white?text=Prime+Renovation') center/cover;
-      height: 320px;
-      border-radius: 40px;
-      box-shadow: var(--shadow);
+    
+    .mobile-nav-links a {
+      text-decoration: none;
+      color: var(--text-dark);
+      font-size: 1.5rem;
+      font-weight: 600;
+      padding: 0.5rem 0;
+      border-bottom: 1px solid var(--border);
     }
-    /* why us */
-    .features {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(180px,1fr));
-      gap: 1.8rem;
-    }
-    /* CTA */
-    .cta-section {
-      background: var(--primary);
-      color: white;
-      border-radius: 48px;
-      padding: 3.5rem 2rem;
-      text-align: center;
-      margin: 4rem 0;
-    }
-    .cta-section h2, .cta-section p { color: white; }
-    /* contact sticky */
+    
+    /* Sticky Contact Button */
     .sticky-contact {
       position: fixed;
       bottom: 30px;
       right: 30px;
       background: var(--primary);
       color: white;
-      width: 65px;
-      height: 65px;
+      width: 70px;
+      height: 70px;
       border-radius: 50%;
       display: flex;
       align-items: center;
       justify-content: center;
-      box-shadow: 0 8px 20px rgba(0,80,120,0.5);
-      z-index: 100;
-      transition: 0.2s;
-      border: 2px solid white;
+      box-shadow: var(--shadow-lg);
+      z-index: 999;
+      transition: var(--transition);
+      border: 3px solid white;
+      text-decoration: none;
     }
-    .sticky-contact i { font-size: 2rem; }
-    .sticky-contact:hover { transform: scale(1.1); background: #0b5e7a; }
-    /* forms */
-    .contact-form {
+    
+    .sticky-contact i {
+      font-size: 2rem;
+    }
+    
+    .sticky-contact:hover {
+      transform: scale(1.1) rotate(5deg);
+      background: var(--accent);
+    }
+    
+    .sticky-contact .tooltip {
+      position: absolute;
+      right: 80px;
+      background: var(--text-dark);
+      color: white;
+      padding: 0.5rem 1rem;
+      border-radius: 50px;
+      font-size: 0.9rem;
+      white-space: nowrap;
+      opacity: 0;
+      transition: var(--transition);
+      pointer-events: none;
+    }
+    
+    .sticky-contact:hover .tooltip {
+      opacity: 1;
+      right: 90px;
+    }
+    
+    /* Hero Section */
+    .hero {
+      background: linear-gradient(135deg, var(--gray-bg) 0%, var(--white) 100%);
+      padding: 4rem 0;
+      position: relative;
+      overflow: hidden;
+    }
+    
+    .hero::before {
+      content: '';
+      position: absolute;
+      top: -50%;
+      right: -10%;
+      width: 80%;
+      height: 200%;
+      background: radial-gradient(circle, rgba(11,79,108,0.03) 0%, transparent 70%);
+      border-radius: 50%;
+    }
+    
+    .hero-content {
       display: grid;
-      gap: 1.5rem;
-      max-width: 600px;
+      grid-template-columns: 1fr 1fr;
+      gap: 4rem;
+      align-items: center;
+      position: relative;
+      z-index: 1;
     }
-    .form-group input, .form-group textarea {
+    
+    .hero-text h1 {
+      margin-bottom: 1.5rem;
+    }
+    
+    .hero-text .highlight {
+      color: var(--primary);
+      position: relative;
+      display: inline-block;
+    }
+    
+    .hero-text .highlight::after {
+      content: '';
+      position: absolute;
+      bottom: 5px;
+      left: 0;
+      width: 100%;
+      height: 8px;
+      background: var(--accent-light);
+      z-index: -1;
+    }
+    
+    .hero-features {
+      display: flex;
+      gap: 2rem;
+      margin: 2rem 0;
+    }
+    
+    .hero-feature {
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+    
+    .hero-feature i {
+      color: var(--accent);
+      font-size: 1.2rem;
+    }
+    
+    .hero-image {
+      background: url('https://placehold.co/800x600/0b4f6c/white?text=Prime+Home+Renovation') center/cover;
+      height: 500px;
+      border-radius: 40px;
+      box-shadow: var(--shadow-lg);
+      position: relative;
+    }
+    
+    .hero-image::before {
+      content: '';
+      position: absolute;
+      top: 20px;
+      left: 20px;
+      width: 100%;
+      height: 100%;
+      border: 3px solid var(--accent);
+      border-radius: 40px;
+      z-index: -1;
+    }
+    
+    /* Cards & Grids */
+    .services-grid,
+    .projects-grid,
+    .testimonials-grid,
+    .team-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 2rem;
+      margin: 3rem 0;
+    }
+    
+    .service-card {
+      background: var(--white);
+      border-radius: 24px;
+      padding: 2rem;
+      box-shadow: var(--shadow-sm);
+      transition: var(--transition);
+      border: 1px solid var(--border);
+      position: relative;
+      overflow: hidden;
+    }
+    
+    .service-card::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 4px;
+      background: var(--primary);
+      transform: scaleX(0);
+      transition: var(--transition);
+    }
+    
+    .service-card:hover {
+      transform: translateY(-5px);
+      box-shadow: var(--shadow-lg);
+    }
+    
+    .service-card:hover::before {
+      transform: scaleX(1);
+    }
+    
+    .service-icon {
+      font-size: 2.5rem;
+      color: var(--primary);
+      margin-bottom: 1.5rem;
+    }
+    
+    .project-card {
+      background: var(--white);
+      border-radius: 24px;
+      overflow: hidden;
+      box-shadow: var(--shadow-sm);
+      transition: var(--transition);
+    }
+    
+    .project-card:hover {
+      transform: translateY(-5px);
+      box-shadow: var(--shadow-lg);
+    }
+    
+    .project-image {
+      width: 100%;
+      height: 250px;
+      object-fit: cover;
+      transition: var(--transition);
+    }
+    
+    .project-card:hover .project-image {
+      transform: scale(1.05);
+    }
+    
+    .project-content {
+      padding: 1.5rem;
+    }
+    
+    .testimonial-card {
+      background: var(--white);
+      border-radius: 24px;
+      padding: 2rem;
+      box-shadow: var(--shadow-sm);
+      border: 1px solid var(--border);
+      position: relative;
+    }
+    
+    .testimonial-card::before {
+      content: '"';
+      position: absolute;
+      top: -10px;
+      left: 20px;
+      font-size: 5rem;
+      color: var(--primary-light);
+      opacity: 0.2;
+      font-family: serif;
+    }
+    
+    .testimonial-rating {
+      color: #fbbf24;
+      margin-bottom: 1rem;
+    }
+    
+    .testimonial-author {
+      display: flex;
+      align-items: center;
+      gap: 1rem;
+      margin-top: 1.5rem;
+    }
+    
+    .author-avatar {
+      width: 50px;
+      height: 50px;
+      border-radius: 50%;
+      background: var(--gray-light);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 600;
+      color: var(--primary);
+    }
+    
+    /* Why Choose Us */
+    .features-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 2rem;
+      margin: 3rem 0;
+    }
+    
+    .feature-item {
+      text-align: center;
+      padding: 2rem;
+      background: var(--white);
+      border-radius: 24px;
+      box-shadow: var(--shadow-sm);
+    }
+    
+    .feature-icon {
+      width: 80px;
+      height: 80px;
+      background: var(--accent-light);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin: 0 auto 1.5rem;
+    }
+    
+    .feature-icon i {
+      font-size: 2rem;
+      color: var(--accent);
+    }
+    
+    /* CTA Section */
+    .cta-section {
+      background: linear-gradient(135deg, var(--primary) 0%, var(--primary-light) 100%);
+      color: white;
+      border-radius: 48px;
+      padding: 4rem;
+      text-align: center;
+      margin: 4rem 0;
+    }
+    
+    .cta-section h2,
+    .cta-section p {
+      color: white;
+    }
+    
+    .cta-section p {
+      opacity: 0.9;
+      font-size: 1.2rem;
+      max-width: 600px;
+      margin: 1rem auto 2rem;
+    }
+    
+    /* Contact Form */
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 3rem;
+      margin: 3rem 0;
+    }
+    
+    .contact-form {
+      background: var(--white);
+      padding: 2rem;
+      border-radius: 24px;
+      box-shadow: var(--shadow-md);
+    }
+    
+    .form-group {
+      margin-bottom: 1.5rem;
+    }
+    
+    .form-group label {
+      display: block;
+      margin-bottom: 0.5rem;
+      font-weight: 500;
+      color: var(--text-dark);
+    }
+    
+    .form-group input,
+    .form-group select,
+    .form-group textarea {
       width: 100%;
       padding: 1rem;
-      border: 1px solid var(--border);
-      border-radius: 30px;
+      border: 2px solid var(--border);
+      border-radius: 12px;
       font-family: inherit;
+      font-size: 1rem;
+      transition: var(--transition);
     }
-    /* map placeholder */
+    
+    .form-group input:focus,
+    .form-group select:focus,
+    .form-group textarea:focus {
+      outline: none;
+      border-color: var(--primary);
+    }
+    
+    .contact-info {
+      background: var(--gray-bg);
+      padding: 2rem;
+      border-radius: 24px;
+    }
+    
+    .info-item {
+      display: flex;
+      align-items: center;
+      gap: 1rem;
+      margin-bottom: 1.5rem;
+      padding: 1rem;
+      background: var(--white);
+      border-radius: 12px;
+    }
+    
+    .info-item i {
+      width: 40px;
+      height: 40px;
+      background: var(--accent-light);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--accent);
+      font-size: 1.2rem;
+    }
+    
     .map-placeholder {
-      background: #cbd5e1;
-      height: 220px;
-      border-radius: 32px;
+      background: var(--gray-medium);
+      height: 300px;
+      border-radius: 24px;
       display: flex;
       align-items: center;
       justify-content: center;
       color: var(--text-dark);
       font-weight: 500;
+      margin-top: 2rem;
+      position: relative;
+      overflow: hidden;
     }
-    /* responsive */
-    @media (max-width: 768px) {
-      .nav-links { display: none; }
-      .mobile-menu { display: block; }
-      .hero-content { flex-direction: column; }
-      .sticky-contact { width: 55px; height: 55px; bottom: 20px; right: 20px; }
+    
+    .map-placeholder::before {
+      content: '📍';
+      font-size: 3rem;
+      opacity: 0.5;
     }
-    /* page sections spacing */
-    section { padding: 3rem 0; }
-    .badge {
-      background: var(--accent);
+    
+    /* Business Hours */
+    .hours-grid {
+      display: grid;
+      gap: 0.5rem;
+      margin-top: 1rem;
+    }
+    
+    .hours-row {
+      display: flex;
+      justify-content: space-between;
+      padding: 0.5rem 0;
+      border-bottom: 1px dashed var(--border);
+    }
+    
+    /* Footer */
+    .footer {
+      background: var(--text-dark);
       color: white;
-      padding: 0.3rem 1rem;
-      border-radius: 50px;
-      font-size: 0.9rem;
-      display: inline-block;
+      padding: 4rem 0 2rem;
+      margin-top: 4rem;
     }
-    hr { border-color: var(--border); margin: 1rem 0; }
+    
+    .footer-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 3rem;
+      margin-bottom: 3rem;
+    }
+    
+    .footer-col h4 {
+      color: white;
+      margin-bottom: 1.5rem;
+    }
+    
+    .footer-col ul {
+      list-style: none;
+    }
+    
+    .footer-col ul li {
+      margin-bottom: 0.75rem;
+    }
+    
+    .footer-col ul li a {
+      color: #cbd5e1;
+      text-decoration: none;
+      transition: var(--transition);
+    }
+    
+    .footer-col ul li a:hover {
+      color: white;
+      padding-left: 5px;
+    }
+    
+    .social-links {
+      display: flex;
+      gap: 1rem;
+    }
+    
+    .social-links a {
+      width: 40px;
+      height: 40px;
+      background: rgba(255,255,255,0.1);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: white;
+      text-decoration: none;
+      transition: var(--transition);
+    }
+    
+    .social-links a:hover {
+      background: var(--primary);
+      transform: translateY(-3px);
+    }
+    
+    .footer-bottom {
+      text-align: center;
+      padding-top: 2rem;
+      border-top: 1px solid rgba(255,255,255,0.1);
+      color: #94a3b8;
+    }
+    
+    /* Page Header */
+    .page-header {
+      background: linear-gradient(135deg, var(--primary) 0%, var(--primary-light) 100%);
+      color: white;
+      padding: 4rem 0;
+      text-align: center;
+    }
+    
+    .page-header h1 {
+      color: white;
+      margin-bottom: 1rem;
+    }
+    
+    .page-header p {
+      color: rgba(255,255,255,0.9);
+      font-size: 1.2rem;
+      max-width: 600px;
+      margin: 0 auto;
+    }
+    
+    /* Breadcrumbs */
+    .breadcrumbs {
+      padding: 1rem 0;
+      background: var(--gray-bg);
+    }
+    
+    .breadcrumbs ul {
+      display: flex;
+      gap: 0.5rem;
+      list-style: none;
+    }
+    
+    .breadcrumbs ul li:not(:last-child)::after {
+      content: '/';
+      margin-left: 0.5rem;
+      color: var(--text-muted);
+    }
+    
+    .breadcrumbs a {
+      color: var(--primary);
+      text-decoration: none;
+    }
+    
+    /* Responsive */
+    @media (max-width: 968px) {
+      .nav-links {
+        display: none;
+      }
+      
+      .mobile-menu-btn {
+        display: block;
+      }
+      
+      .hero-content {
+        grid-template-columns: 1fr;
+        gap: 2rem;
+      }
+      
+      .hero-image {
+        height: 350px;
+      }
+      
+      .contact-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+    
+    @media (max-width: 768px) {
+      .container {
+        padding: 0 1rem;
+      }
+      
+      .services-grid,
+      .projects-grid,
+      .testimonials-grid,
+      .team-grid,
+      .features-grid {
+        grid-template-columns: 1fr;
+      }
+      
+      .cta-section {
+        padding: 3rem 1.5rem;
+      }
+      
+      .sticky-contact {
+        width: 60px;
+        height: 60px;
+        bottom: 20px;
+        right: 20px;
+      }
+    }
+    
+    /* Loading Animation */
+    .loading {
+      display: inline-block;
+      width: 20px;
+      height: 20px;
+      border: 3px solid rgba(255,255,255,0.3);
+      border-radius: 50%;
+      border-top-color: white;
+      animation: spin 1s ease-in-out infinite;
+    }
+    
+    @keyframes spin {
+      to { transform: rotate(360deg); }
+    }
+    
+    /* Success Message */
+    .success-message {
+      background: var(--success);
+      color: white;
+      padding: 1rem;
+      border-radius: 12px;
+      margin-bottom: 1rem;
+      display: none;
+    }
+    
+    .success-message.show {
+      display: block;
+    }
+    
+    /* Error Message */
+    .error-message {
+      background: #ef4444;
+      color: white;
+      padding: 1rem;
+      border-radius: 12px;
+      margin-bottom: 1rem;
+      display: none;
+    }
+    
+    .error-message.show {
+      display: block;
+    }
   </style>
 </head>
 <body>
-<!-- STICKY CONTACT BUTTON (lead gen) -->
-<a href="#quote-form" class="sticky-contact" aria-label="Request a free quote">
-  <i class="fas fa-file-signature"></i>
-</a>
+  <!-- Sticky Contact Button -->
+  <a href="contact.html" class="sticky-contact">
+    <i class="fas fa-file-signature"></i>
+    <span class="tooltip">Free Quote</span>
+  </a>
 
-<!-- NAVIGATION -->
-<header class="navbar">
-  <div class="container nav-container">
-    <a href="index.html" class="logo">Prime<span style="color:var(--accent);">Home</span></a>
-    <nav class="nav-links">
-      <a href="index.html">Home</a>
-      <a href="services.html">Services</a>
-      <a href="projects.html">Projects</a>
-      <a href="about.html">About</a>
-      <a href="testimonials.html">Testimonials</a>
-      <a href="contact.html">Contact</a>
-    </nav>
-    <button class="mobile-menu" aria-label="Menu">☰</button>
+  <!-- Mobile Menu -->
+  <div class="mobile-menu" id="mobileMenu">
+    <div class="mobile-menu-header">
+      <a href="index.html" class="logo">Prime<span>Home</span></a>
+      <button class="close-menu" onclick="toggleMobileMenu()"><i class="fas fa-times"></i></button>
+    </div>
+    <div class="mobile-nav-links">
+      <a href="index.html" onclick="toggleMobileMenu()">Home</a>
+      <a href="services.html" onclick="toggleMobileMenu()">Services</a>
+      <a href="projects.html" onclick="toggleMobileMenu()">Projects</a>
+      <a href="about.html" onclick="toggleMobileMenu()">About Us</a>
+      <a href="testimonials.html" onclick="toggleMobileMenu()">Testimonials</a>
+      <a href="contact.html" onclick="toggleMobileMenu()">Contact</a>
+    </div>
   </div>
-</header>
 
-<!-- ========== HOME PAGE (index.html) ========== -->
-<main>
-  <!-- Hero -->
-  <section class="hero">
-    <div class="container hero-content">
-      <div class="hero-text">
-        <h1>Transform your home<br>with <span style="color:var(--primary);">Prime</span> expertise</h1>
-        <p style="font-size:1.3rem; margin:1rem 0 2rem;">Renovations, repairs & installations — trusted local contractor.</p>
-        <a href="contact.html#quote" class="btn">📋 Request a Free Quote</a>
+  <!-- Navigation -->
+  <nav class="navbar">
+    <div class="container nav-container">
+      <a href="index.html" class="logo">Prime<span>Home</span></a>
+      <div class="nav-links">
+        <a href="index.html" class="active">Home</a>
+        <a href="services.html">Services</a>
+        <a href="projects.html">Projects</a>
+        <a href="about.html">About Us</a>
+        <a href="testimonials.html">Testimonials</a>
+        <a href="contact.html">Contact</a>
+        <a href="contact.html#quote" class="btn btn-outline" style="padding: 0.5rem 1.5rem;">Get Quote</a>
       </div>
-      <div class="hero-image"></div>
+      <button class="mobile-menu-btn" onclick="toggleMobileMenu()">
+        <i class="fas fa-bars"></i>
+      </button>
     </div>
-  </section>
+  </nav>
 
-  <!-- Services overview -->
-  <section class="container">
-    <h2>Our Services</h2>
-    <div class="service-grid">
-      <div class="card"><i class="fas fa-home icon-large"></i><h3>Home Renovation</h3><p>Full interior/exterior updates, modern design.</p></div>
-      <div class="card"><i class="fas fa-utensils icon-large"></i><h3>Kitchen Remodeling</h3><p>Custom cabinets, quartz, layout.</p></div>
-      <div class="card"><i class="fas fa-bath icon-large"></i><h3>Bathroom Remodeling</h3><p>Tile, vanities, walk-in showers.</p></div>
-      <div class="card"><i class="fas fa-border-all icon-large"></i><h3>Flooring Installation</h3><p>Hardwood, LVP, tile.</p></div>
-    </div>
-    <div style="text-align:right;"><a href="services.html" class="btn-outline btn">All services →</a></div>
-  </section>
+  <!-- Main Content - Home Page -->
+  <main id="home-page">
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="container hero-content">
+        <div class="hero-text">
+          <h1>
+            Transform Your Home With
+            <span class="highlight">Prime</span> Expertise
+          </h1>
+          <p style="font-size: 1.2rem; margin-bottom: 2rem;">
+            Milwaukee's trusted home improvement contractor for renovations, repairs, and installations. Over 15 years of excellence.
+          </p>
+          <div class="hero-features">
+            <div class="hero-feature">
+              <i class="fas fa-check-circle"></i>
+              <span>Licensed & Insured</span>
+            </div>
+            <div class="hero-feature">
+              <i class="fas fa-star"></i>
+              <span>4.9 Rating</span>
+            </div>
+            <div class="hero-feature">
+              <i class="fas fa-clock"></i>
+              <span>Free Estimates</span>
+            </div>
+          </div>
+          <div style="display: flex; gap: 1rem; flex-wrap: wrap;">
+            <a href="contact.html#quote" class="btn">Request Free Quote <i class="fas fa-arrow-right"></i></a>
+            <a href="projects.html" class="btn btn-outline">View Our Work</a>
+          </div>
+        </div>
+        <div class="hero-image"></div>
+      </div>
+    </section>
 
-  <!-- Why choose us -->
-  <section class="container">
-    <h2>Why Prime Home</h2>
-    <div class="features">
-      <div><i class="fas fa-star" style="color:var(--primary);"></i> 15+ years experience</div>
-      <div><i class="fas fa-tools"></i> Licensed & insured</div>
-      <div><i class="fas fa-clock"></i> On time, on budget</div>
-      <div><i class="fas fa-leaf"></i> Eco-friendly options</div>
-    </div>
-  </section>
+    <!-- Services Overview -->
+    <section class="container" style="padding: 4rem 0;">
+      <div style="text-align: center; max-width: 700px; margin: 0 auto 3rem;">
+        <span class="badge" style="background: var(--accent-light); color: var(--accent); padding: 0.5rem 1rem; border-radius: 50px; font-weight: 600;">OUR SERVICES</span>
+        <h2 style="margin-top: 1rem;">Comprehensive Home Improvement Solutions</h2>
+        <p>From minor repairs to complete renovations, we handle it all with quality craftsmanship.</p>
+      </div>
+      
+      <div class="services-grid">
+        <div class="service-card">
+          <div class="service-icon"><i class="fas fa-home"></i></div>
+          <h3>Home Renovation</h3>
+          <p>Complete interior and exterior renovations to transform your living space and increase property value.</p>
+          <a href="services.html#renovation" style="color: var(--primary); text-decoration: none; font-weight: 600;">Learn More →</a>
+        </div>
+        
+        <div class="service-card">
+          <div class="service-icon"><i class="fas fa-utensils"></i></div>
+          <h3>Kitchen Remodeling</h3>
+          <p>Custom kitchen designs with modern appliances, beautiful cabinetry, and stunning countertops.</p>
+          <a href="services.html#kitchen" style="color: var(--primary); text-decoration: none; font-weight: 600;">Learn More →</a>
+        </div>
+        
+        <div class="service-card">
+          <div class="service-icon"><i class="fas fa-bath"></i></div>
+          <h3>Bathroom Remodeling</h3>
+          <p>Luxurious bathroom transformations with walk-in showers, soaking tubs, and premium fixtures.</p>
+          <a href="services.html#bathroom" style="color: var(--primary); text-decoration: none; font-weight: 600;">Learn More →</a>
+        </div>
+        
+        <div class="service-card">
+          <div class="service-icon"><i class="fas fa-border-all"></i></div>
+          <h3>Flooring Installation</h3>
+          <p>Professional installation of hardwood, luxury vinyl, tile, and carpet for every room.</p>
+          <a href="services.html#flooring" style="color: var(--primary); text-decoration: none; font-weight: 600;">Learn More →</a>
+        </div>
+        
+        <div class="service-card">
+          <div class="service-icon"><i class="fas fa-bolt"></i></div>
+          <h3>Electrical Repairs</h3>
+          <p>Licensed electricians for panel upgrades, wiring, lighting installation, and safety inspections.</p>
+          <a href="services.html#electrical" style="color: var(--primary); text-decoration: none; font-weight: 600;">Learn More →</a>
+        </div>
+        
+        <div class="service-card">
+          <div class="service-icon"><i class="fas fa-wrench"></i></div>
+          <h3>Plumbing Repairs</h3>
+          <p>Expert plumbing services including leak repair, pipe replacement, and water heater installation.</p>
+          <a href="services.html#plumbing" style="color: var(--primary); text-decoration: none; font-weight: 600;">Learn More →</a>
+        </div>
+      </div>
+      
+      <div style="text-align: center; margin-top: 3rem;">
+        <a href="services.html" class="btn">View All Services</a>
+      </div>
+    </section>
 
-  <!-- Recent projects gallery -->
-  <section class="container">
-    <h2>Recent projects</h2>
-    <div class="projects-grid">
-      <div><img src="https://placehold.co/600x400/e2e8f0/1e293b?text=Kitchen+Before" class="project-img"><p>Kitchen remodel - Oak Creek</p></div>
-      <div><img src="https://placehold.co/600x400/cbd5e1/1e293b?text=Bath+After" class="project-img"><p>Bathroom - Franklin</p></div>
-      <div><img src="https://placehold.co/600x400/f1f5f9/1e293b?text=Deck+repair" class="project-img"><p>Deck & flooring - Greenfield</p></div>
-    </div>
-  </section>
+    <!-- Why Choose Us -->
+    <section style="background: var(--gray-bg); padding: 4rem 0;">
+      <div class="container">
+        <div style="text-align: center; max-width: 700px; margin: 0 auto 3rem;">
+          <span class="badge" style="background: var(--accent-light); color: var(--accent); padding: 0.5rem 1rem; border-radius: 50px; font-weight: 600;">WHY CHOOSE US</span>
+          <h2 style="margin-top: 1rem;">The Prime Home Difference</h2>
+          <p>We combine expertise with integrity to deliver exceptional results every time.</p>
+        </div>
+        
+        <div class="features-grid">
+          <div class="feature-item">
+            <div class="feature-icon">
+              <i class="fas fa-medal"></i>
+            </div>
+            <h3>15+ Years Experience</h3>
+            <p>Decades of combined experience in home improvement and renovations.</p>
+          </div>
+          
+          <div class="feature-item">
+            <div class="feature-icon">
+              <i class="fas fa-shield-alt"></i>
+            </div>
+            <h3>Fully Licensed & Insured</h3>
+            <p>All work is fully licensed, bonded, and insured for your protection.</p>
+          </div>
+          
+          <div class="feature-item">
+            <div class="feature-icon">
+              <i class="fas fa-clock"></i>
+            </div>
+            <h3>On-Time Completion</h3>
+            <p>We respect your time and complete projects on schedule and within budget.</p>
+          </div>
+          
+          <div class="feature-item">
+            <div class="feature-icon">
+              <i class="fas fa-leaf"></i>
+            </div>
+            <h3>Eco-Friendly Options</h3>
+            <p>Sustainable materials and energy-efficient solutions available.</p>
+          </div>
+          
+          <div class="feature-item">
+            <div class="feature-icon">
+              <i class="fas fa-trophy"></i>
+            </div>
+            <h3>Award Winning</h3>
+            <p>Multiple "Best of Home Improvement" awards from local associations.</p>
+          </div>
+          
+          <div class="feature-item">
+            <div class="feature-icon">
+              <i class="fas fa-hand-holding-heart"></i>
+            </div>
+            <h3>100% Satisfaction</h3>
+            <p>We're not happy until you're happy with every detail of our work.</p>
+          </div>
+        </div>
+      </div>
+    </section>
 
-  <!-- Testimonials -->
-  <section class="container">
-    <h2>Happy homeowners</h2>
-    <div class="testimonials-grid">
-      <div class="card"><i class="fas fa-quote-left"></i> “Kitchen looks amazing! Great communication.” <br>— Laura M., Milwaukee</div>
-      <div class="card"><i class="fas fa-quote-left"></i> “Fixed my electrical issue same day.” <br>— Robert K., Wauwatosa</div>
-      <div class="card"><i class="fas fa-quote-left"></i> “Bathroom remodel exceeded expectations.” <br>— Patricia S., Brookfield</div>
-    </div>
-    <div style="text-align:center; margin-top:1rem;"><a href="testimonials.html" class="btn-outline btn">Read all reviews</a></div>
-  </section>
+    <!-- Recent Projects Gallery -->
+    <section class="container" style="padding: 4rem 0;">
+      <div style="text-align: center; max-width: 700px; margin: 0 auto 3rem;">
+        <span class="badge" style="background: var(--accent-light); color: var(--accent); padding: 0.5rem 1rem; border-radius: 50px; font-weight: 600;">PORTFOLIO</span>
+        <h2 style="margin-top: 1rem;">Recent Transformations</h2>
+        <p>Take a look at some of our favorite before-and-after projects.</p>
+      </div>
+      
+      <div class="projects-grid">
+        <div class="project-card">
+          <img src="https://placehold.co/600x400/e2e8f0/1e293b?text=Kitchen+Before" alt="Kitchen Before" class="project-image">
+          <div class="project-content">
+            <h3>Modern Kitchen Remodel</h3>
+            <p>Complete kitchen transformation with custom cabinets and quartz countertops.</p>
+            <div style="display: flex; gap: 0.5rem; margin-top: 1rem;">
+              <span class="badge" style="background: var(--gray-light); color: var(--text-dark);">Kitchen</span>
+              <span class="badge" style="background: var(--gray-light); color: var(--text-dark);">Waukesha</span>
+            </div>
+          </div>
+        </div>
+        
+        <div class="project-card">
+          <img src="https://placehold.co/600x400/cbd5e1/1e293b?text=Bathroom+After" alt="Bathroom After" class="project-image">
+          <div class="project-content">
+            <h3>Luxury Bathroom Suite</h3>
+            <p>Spa-like bathroom with walk-in shower and heated floors.</p>
+            <div style="display: flex; gap: 0.5rem; margin-top: 1rem;">
+              <span class="badge" style="background: var(--gray-light); color: var(--text-dark);">Bathroom</span>
+              <span class="badge" style="background: var(--gray-light); color: var(--text-dark);">Brookfield</span>
+            </div>
+          </div>
+        </div>
+        
+        <div class="project-card">
+          <img src="https://placehold.co/600x400/f1f5f9/1e293b?text=Basement+Finish" alt="Basement Finish" class="project-image">
+          <div class="project-content">
+            <h3>Basement Transformation</h3>
+            <p>Finished basement with home theater and wet bar.</p>
+            <div style="display: flex; gap: 0.5rem; margin-top: 1rem;">
+              <span class="badge" style="background: var(--gray-light); color: var(--text-dark);">Basement</span>
+              <span class="badge" style="background: var(--gray-light); color: var(--text-dark);">Franklin</span>
+            </div>
+          </div>
+        </div>
+      </div>
+      
+      <div style="text-align: center; margin-top: 2rem;">
+        <a href="projects.html" class="btn btn-outline">View Full Portfolio <i class="fas fa-arrow-right"></i></a>
+      </div>
+    </section>
 
-  <!-- CTA + contact preview -->
-  <div class="container">
-    <div class="cta-section">
-      <h2>Ready to upgrade your home?</h2>
-      <p style="margin-bottom:2rem;">Free consultation · same‑week estimate</p>
-      <a href="contact.html" class="btn" style="background:white; color:var(--primary);">Get your free quote</a>
+    <!-- Testimonials -->
+    <section style="background: var(--gray-bg); padding: 4rem 0;">
+      <div class="container">
+        <div style="text-align: center; max-width: 700px; margin: 0 auto 3rem;">
+          <span class="badge" style="background: var(--accent-light); color: var(--accent); padding: 0.5rem 1rem; border-radius: 50px; font-weight: 600;">TESTIMONIALS</span>
+          <h2 style="margin-top: 1rem;">What Our Clients Say</h2>
+          <p>Don't just take our word for it - hear from our happy customers.</p>
+        </div>
+        
+        <div class="testimonials-grid">
+          <div class="testimonial-card">
+            <div class="testimonial-rating">
+              <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+            </div>
+            <p>"Prime Home did an amazing job on our kitchen remodel. Professional, on time, and the quality is outstanding. Couldn't be happier!"</p>
+            <div class="testimonial-author">
+              <div class="author-avatar">JD</div>
+              <div>
+                <strong>John Davis</strong>
+                <p style="font-size: 0.9rem;">Wauwatosa, WI</p>
+              </div>
+            </div>
+          </div>
+          
+          <div class="testimonial-card">
+            <div class="testimonial-rating">
+              <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+            </div>
+            <p>"Had an emergency plumbing issue and they came out same day. Fair price and fixed it right. Will definitely use them again."</p>
+            <div class="testimonial-author">
+              <div class="author-avatar">SM</div>
+              <div>
+                <strong>Sarah Miller</strong>
+                <p style="font-size: 0.9rem;">Greenfield, WI</p>
+              </div>
+            </div>
+          </div>
+          
+          <div class="testimonial-card">
+            <div class="testimonial-rating">
+              <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+            </div>
+            <p>"Our bathroom renovation exceeded expectations. The team was clean, respectful, and finished ahead of schedule. Highly recommend!"</p>
+            <div class="testimonial-author">
+              <div class="author-avatar">RT</div>
+              <div>
+                <strong>Robert Thompson</strong>
+                <p style="font-size: 0.9rem;">Oak Creek, WI</p>
+              </div>
+            </div>
+          </div>
+        </div>
+        
+        <div style="text-align: center; margin-top: 2rem;">
+          <a href="testimonials.html" class="btn btn-outline">Read More Reviews</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA Section -->
+    <div class="container">
+      <div class="cta-section">
+        <h2>Ready to Start Your Project?</h2>
+        <p>Get a free, no-obligation quote from our team today. We'll discuss your vision and provide a detailed estimate.</p>
+        <div style="display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap;">
+          <a href="contact.html#quote" class="btn btn-light">Request Free Quote</a>
+          <a href="tel:+14145551200" class="btn btn-outline" style="border-color: white; color: white;">Call Us Now</a>
+        </div>
+      </div>
     </div>
+
+    <!-- Contact Preview -->
+    <section class="container" style="padding: 4rem 0;">
+      <div style="text-align: center; max-width: 700px; margin: 0 auto 3rem;">
+        <h2>Get In Touch</h2>
+        <p>Have questions? We're here to help with your home improvement needs.</p>
+      </div>
+      
+      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 2rem;">
+        <div class="info-item">
+          <i class="fas fa-phone"></i>
+          <div>
+            <h4>Phone</h4>
+            <p>(414) 555-1200</p>
+            <p style="font-size: 0.9rem;">Mon-Fri 8am-6pm</p>
+          </div>
+        </div>
+        
+        <div class="info-item">
+          <i class="fas fa-envelope"></i>
+          <div>
+            <h4>Email</h4>
+            <p>hello@primehomeimprovement.com</p>
+            <p style="font-size: 0.9rem;">24/7 response</p>
+          </div>
+        </div>
+        
+        <div class="info-item">
+          <i class="fas fa-map-marker-alt"></i>
+          <div>
+            <h4>Location</h4>
+            <p>7312 W Greenfield Ave</p>
+            <p>Milwaukee, WI 53214</p>
+          </div>
+        </div>
+      </div>
+      
+      <div class="map-placeholder"></div>
+    </section>
+  </main>
+
+  <!-- Services Page (hidden by default) -->
+  <div id="services-page" style="display: none;">
+    <div class="page-header">
+      <div class="container">
+        <h1>Our Services</h1>
+        <p>Comprehensive home improvement solutions tailored to your needs</p>
+      </div>
+    </div>
+    
+    <div class="breadcrumbs">
+      <div class="container">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li>Services</li>
+        </ul>
+      </div>
+    </div>
+    
+    <section class="container" style="padding: 4rem 0;">
+      <!-- Home Renovation -->
+      <div id="renovation" style="margin-bottom: 4rem;">
+        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 3rem; align-items: center;">
+          <div>
+            <span class="badge" style="background: var(--accent-light); color: var(--accent); margin-bottom: 1rem;">SERVICE 01</span>
+            <h2>Home Renovation</h2>
+            <p>Complete home transformations that breathe new life into your living space. Our comprehensive renovation services cover everything from structural changes to finishing touches.</p>
+            
+            <h4 style="margin-top: 2rem;">Benefits</h4>
+            <ul style="list-style: none;">
+              <li style="margin-bottom: 0.5rem;"><i class="fas fa-check" style="color: var(--accent); margin-right: 0.5rem;"></i> Increase property value by up to 20%</li>
+              <li style="margin-bottom: 0.5rem;"><i class="fas fa-check" style="color: var(--accent); margin-right: 0.5rem;"></i> Modern, energy-efficient upgrades</li>
+              <li style="margin-bottom: 0.5rem;"><i class="fas fa-check" style="color: var(--accent); margin-right: 0.5rem;"></i> Customized to your lifestyle</li>
+            </ul>
+            
+            <h4 style="margin-top: 2rem;">Our Process</h4>
+            <ol style="margin-left: 1.5rem;">
+              <li>Initial consultation and needs assessment</li>
+              <li>Design and material selection</li>
+              <li>Detailed quote and timeline</li>
+              <li>Professional execution with regular updates</li>
+              <li>Final walkthrough and satisfaction guarantee</li>
+            </ol>
+          </div>
+          <div>
+            <img src="https://placehold.co/600x800/0b4f6c/white?text=Home+Renovation" alt="Home Renovation" style="width: 100%; border-radius: 24px; box-shadow: var(--shadow-lg);">
+          </div>
+        </div>
+      </div>
+      
+      <!-- Kitchen Remodeling -->
+      <div id="kitchen" style="margin-bottom: 4rem;">
+        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 3rem; align-items: center;">
+          <div>
+            <img src="https://placehold.co/600x800/2a9d8f/white?text=Kitchen+Remodeling" alt="Kitchen Remodeling" style="width: 100%; border-radius: 24px; box-shadow: var(--shadow-lg);">
+          </div>
+          <div>
+            <span class="badge" style="background: var(--accent-light); color: var(--accent); margin-bottom: 1rem;">SERVICE 02</span>
+            <h2>Kitchen Remodeling</h2>
+            <p>Transform your kitchen into the heart of your home with our expert remodeling services. We create beautiful, functional spaces perfect for cooking and entertaining.</p>
+            
+            <h4 style="margin-top: 2rem;">Benefits</h4>
+            <ul style="list-style: none;">
+              <li style="margin-bottom: 0.5rem;"><i class="fas fa-check" style="color: var(--accent); margin-right: 0.5rem;"></i> 70-80% return on investment</li>
+              <li style="margin-bottom: 0.5rem;"><i class="fas fa-check" style="color: var(--accent); margin-right: 0.5rem;"></i> Custom cabinetry and storage solutions</li>
+              <li style="margin-bottom: 0.5rem;"><i class="fas fa-check" style="color: var(--accent); margin-right: 0.5rem;"></i> Premium countertop and backsplash options</li>
+            </ul>
+            
+            <h4 style="margin-top: 2rem;">Our Process</h4>
+            <ol style="margin-left: 1.5rem;">
+              <li>3D design and layout planning</li>
+              <li>Material selection (cabinets, countertops, fixtures)</li>
+              <li>Professional demolition and installation</li>
+              <li>Plumbing and electrical integration</li>
+              <li>Final finishing and walkthrough</li>
+            </ol>
+          </div>
+        </div>
+      </div>
+      
+      <!-- Continue with other services similarly... -->
+    </section>
   </div>
 
-  <!-- contact preview on home -->
-  <section class="container">
-    <h2>Contact us</h2>
-    <div style="display:flex; gap:2rem; flex-wrap:wrap;">
-      <div><i class="fas fa-phone"></i> (414) 555‑1200</div>
-      <div><i class="fas fa-envelope"></i> hello@primehomeimprovement.com</div>
-      <div><i class="fas fa-map-pin"></i> 7312 W Greenfield Ave, Milwaukee, WI</div>
+  <!-- Projects Page (hidden by default) -->
+  <div id="projects-page" style="display: none;">
+    <div class="page-header">
+      <div class="container">
+        <h1>Our Projects</h1>
+        <p>See the transformations we've created for homeowners like you</p>
+      </div>
     </div>
-    <div class="map-placeholder" style="margin-top:2rem;">📍 Google Maps placeholder – Prime Home Improvement</div>
-  </section>
-</main>
-
-<!-- ========== SERVICES PAGE (services.html) embedded (simplified demo) ========== -->
-<section style="background:var(--gray-bg); margin-top:3rem; padding:3rem 0;" id="services-full">
-  <div class="container">
-    <h2>All home improvement services</h2>
-    <div style="display:grid; gap:3rem;">
-      <!-- service blocks (dummy detail) -->
-      <div><h3><i class="fas fa-home"></i> Home Renovation</h3><p>Whole-home updates: drywall, paint, windows, insulation. We handle design to permit. Benefits: increase value, energy savings. Process: consult, design, build, final walk.</p><img src="https://placehold.co/400x200/d9e2ef/1e293b?text=Renovation" style="border-radius:20px;"></div>
-      <div><h3><i class="fas fa-utensils"></i> Kitchen Remodeling</h3><p>Custom cabinetry, quartz/granite, backsplash, lighting. Benefits: modern look, functional. Process: 3D layout, material selection, installation, finish.</p><img src="https://placehold.co/400x200/f0f4fa/1e293b?text=Kitchen" style="border-radius:20px;"></div>
-      <div><h3><i class="fas fa-bath"></i> Bathroom Remodeling</h3><p>Walk-in showers, soaking tubs, waterproof tile. Benefits: spa feel, accessibility. Process: demo, plumbing, tile, fixtures.</p><img src="https://placehold.co/400x200/e6eef9/1e293b?text=Bathroom" style="border-radius:20px;"></div>
-      <div><h3><i class="fas fa-border-all"></i> Flooring Installation</h3><p>Hardwood, LVP, tile, carpet. Benefits: durability, style. Process: measure, subfloor prep, installation, trim.</p><img src="https://placehold.co/400x200/fafcff/1e293b?text=Flooring" style="border-radius:20px;"></div>
-      <div><h3><i class="fas fa-bolt"></i> Electrical Repairs</h3><p>Panel upgrade, wiring, fixtures, outlets. Benefits: safety, code. Process: diagnosis, repair, testing.</p></div>
-      <div><h3><i class="fas fa-wrench"></i> Plumbing Repairs</h3><p>Leak fix, pipe replacement, water heater. Benefits: prevent damage. Process: inspection, repair, quality check.</p></div>
+    
+    <div class="breadcrumbs">
+      <div class="container">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li>Projects</li>
+        </ul>
+      </div>
     </div>
+    
+    <section class="container" style="padding: 4rem 0;">
+      <div class="projects-grid">
+        <!-- Project 1 -->
+        <div class="project-card">
+          <div style="position: relative;">
+            <img src="https://placehold.co/600x400/334155/FFFFFF?text=Before" alt="Before" class="project-image" style="height: 200px;">
+            <img src="https://placehold.co/600x400/0f172a/FFFFFF?text=After" alt="After" class="project-image" style="height: 200px; margin-top: 2px;">
+          </div>
+          <div class="project-content">
+            <h3>Modern Kitchen Transformation</h3>
+            <p>Complete kitchen remodel with custom white shaker cabinets, quartz countertops, and new stainless steel appliances.</p>
+            <p><strong>Location:</strong> Waukesha, WI</p>
+            <p><strong>Duration:</strong> 3 weeks</p>
+          </div>
+        </div>
+        
+        <!-- Project 2 -->
+        <div class="project-card">
+          <div style="position: relative;">
+            <img src="https://placehold.co/600x400/475569/FFFFFF?text=Before" alt="Before" class="project-image" style="height: 200px;">
+            <img src="https://placehold.co/600x400/1e293b/FFFFFF?text=After" alt="After" class="project-image" style="height: 200px; margin-top: 2px;">
+          </div>
+          <div class="project-content">
+            <h3>Spa Bathroom Retreat</h3>
+            <p>Luxury bathroom renovation with walk-in shower, freestanding tub, and heated floors.</p>
+            <p><strong>Location:</strong> Brookfield, WI</p>
+            <p><strong>Duration:</strong> 2 weeks</p>
+          </div>
+        </div>
+        
+        <!-- Add 4 more projects -->
+        <div class="project-card">
+          <div style="position: relative;">
+            <img src="https://placehold.co/600x400/94a3b8/FFFFFF?text=Before" alt="Before" class="project-image" style="height: 200px;">
+            <img src="https://placehold.co/600x400/0f172a/FFFFFF?text=After" alt="After" class="project-image" style="height: 200px; margin-top: 2px;">
+          </div>
+          <div class="project-content">
+            <h3>Basement Finish</h3>
+            <p>Finished basement with home theater, wet bar, and guest bedroom.</p>
+            <p><strong>Location:</strong> Franklin, WI</p>
+            <p><strong>Duration:</strong> 4 weeks</p>
+          </div>
+        </div>
+        
+        <div class="project-card">
+          <div style="position: relative;">
+            <img src="https://placehold.co/600x400/64748b/FFFFFF?text=Before" alt="Before" class="project-image" style="height: 200px;">
+            <img src="https://placehold.co/600x400/1e293b/FFFFFF?text=After" alt="After" class="project-image" style="height: 200px; margin-top: 2px;">
+          </div>
+          <div class="project-content">
+            <h3>Hardwood Flooring Installation</h3>
+            <p>New white oak hardwood floors throughout main level.</p>
+            <p><strong>Location:</strong> Milwaukee, WI</p>
+            <p><strong>Duration:</strong> 1 week</p>
+          </div>
+        </div>
+        
+        <div class="project-card">
+          <div style="position: relative;">
+            <img src="https://placehold.co/600x400/334155/FFFFFF?text=Before" alt="Before" class="project-image" style="height: 200px;">
+            <img src="https://placehold.co/600x400/0f172a/FFFFFF?text=After" alt="After" class="project-image" style="height: 200px; margin-top: 2px;">
+          </div>
+          <div class="project-content">
+            <h3>Electrical Panel Upgrade</h3>
+            <p>Complete electrical system upgrade with new 200-amp panel and wiring.</p>
+            <p><strong>Location:</strong> Greenfield, WI</p>
+            <p><strong>Duration:</strong> 2 days</p>
+          </div>
+        </div>
+        
+        <div class="project-card">
+          <div style="position: relative;">
+            <img src="https://placehold.co/600x400/475569/FFFFFF?text=Before" alt="Before" class="project-image" style="height: 200px;">
+            <img src="https://placehold.co/600x400/1e293b/FFFFFF?text=After" alt="After" class="project-image" style="height: 200px; margin-top: 2px;">
+          </div>
+          <div class="project-content">
+            <h3>Plumbing Renovation</h3>
+            <p>Full plumbing replacement and new fixture installation.</p>
+            <p><strong>Location:</strong> Oak Creek, WI</p>
+            <p><strong>Duration:</strong> 3 days</p>
+          </div>
+        </div>
+      </div>
+    </section>
   </div>
-</section>
 
-<!-- ========== PROJECTS PORTFOLIO (projects.html) ========== -->
-<section class="container">
-  <h2>Before & after transformations</h2>
-  <div class="projects-grid" style="grid-template-columns:repeat(3,1fr);">
-    <div><img src="https://placehold.co/600x400/334155/FFFFFF?text=BEFORE" class="project-img"><img src="https://placehold.co/600x400/0f172a/FFFFFF?text=AFTER" class="project-img" style="margin-top:0.5rem;"><p>Kitchen – Waukesha</p></div>
-    <div><img src="https://placehold.co/600x400/475569/FFFFFF?text=BEFORE" class="project-img"><img src="https://placehold.co/600x400/1e293b/FFFFFF?text=AFTER" class="project-img" style="margin-top:0.5rem;"><p>Bath – Shorewood</p></div>
-    <div><img src="https://placehold.co/600x400/94a3b8/FFFFFF?text=BEFORE" class="project-img"><img src="https://placehold.co/600x400/0f172a/FFFFFF?text=AFTER" class="project-img" style="margin-top:0.5rem;"><p>Basement – West Allis</p></div>
-  </div>
-</section>
-
-<!-- ========== ABOUT US (about.html) ========== -->
-<section class="container">
-  <h2>About Prime Home Improvement</h2>
-  <p>Founded in 2008, we’ve grown from a small crew to a trusted name in Milwaukee area. Mission: quality craftsmanship with honest communication. Our team includes licensed electricians, plumbers, and carpenters. </p>
-  <div style="display:flex; gap:2rem; flex-wrap:wrap; margin:2rem 0;">
-    <div><strong>15+ years</strong> experience</div>
-    <div><strong>500+</strong> projects completed</div>
-    <div><strong>⭐⭐⭐⭐⭐</strong> 4.9 average</div>
-  </div>
-  <h3>Certifications</h3>
-  <p>EPA lead-safe certified · NKBA member · BBB accredited A+</p>
-  <div class="features" style="margin-top:2rem;">
-    <div><i class="fas fa-user-tie"></i> Mike R. – owner (master carpenter)</div>
-    <div><i class="fas fa-user"></i> Lisa T. – design lead</div>
-    <div><i class="fas fa-bolt"></i> Eric – master electrician</div>
-  </div>
-</section>
-
-<!-- ========== TESTIMONIALS (testimonials.html) ========== -->
-<section class="container">
-  <h2>6 real reviews from neighbors</h2>
-  <div class="testimonials-grid" style="grid-template-columns:repeat(3,1fr);">
-    <div class="card">⭐ 5/5 “New roof and siding — professional team” — James P., Bay View</div>
-    <div class="card">⭐ 5/5 “Bathroom renovation done in 1 week!” — Carol B., Tosa</div>
-    <div class="card">⭐ 5/5 “They fixed a tricky leak, fair price.” — David L., Muskego</div>
-    <div class="card">⭐ 5/5 “Kitchen island and backsplash, looks stunning.” — Amanda K., Greendale</div>
-    <div class="card">⭐ 5/5 “Very happy with electrical panel upgrade.” — Tom S., Franklin</div>
-    <div class="card">⭐ 5/5 “Reliable, clean, great communication.” — Nancy R., Oak Creek</div>
-  </div>
-</section>
-
-<!-- ========== CONTACT + LEAD FORM (contact.html) ========== -->
-<section class="container" style="padding-bottom:4rem;" id="quote">
-  <h2>Request a free quote</h2>
-  <div style="display:grid; grid-template-columns:1fr 1fr; gap:3rem;">
-    <div>
-      <form class="contact-form" id="quote-form">
-        <div class="form-group"><input type="text" placeholder="Full name" required></div>
-        <div class="form-group"><input type="email" placeholder="Email address" required></div>
-        <div class="form-group"><input type="tel" placeholder="Phone number" required></div>
-        <div class="form-group"><textarea rows="4" placeholder="Tell us about your project..."></textarea></div>
-        <button class="btn" type="submit">Send request →</button>
-      </form>
-      <p style="margin-top:2rem;">📞 (414) 555-1200  ✉️ hello@primehomeimprovement.com<br>Mon-Fri 8am-6pm | Sat 9am-2pm</p>
+  <!-- About Page (hidden by default) -->
+  <div id="about-page" style="display: none;">
+    <div class="page-header">
+      <div class="container">
+        <h1>About Prime Home Improvement</h1>
+        <p>Your trusted partner in home renovation since 2008</p>
+      </div>
     </div>
-    <div>
-      <div class="map-placeholder" style="height:300px;">Google Map location placeholder<br>7312 W Greenfield Ave, Milwaukee</div>
-      <p class="badge" style="margin-top:1rem;">Free estimate · local family business</p>
+    
+    <div class="breadcrumbs">
+      <div class="container">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li>About Us</li>
+        </ul>
+      </div>
     </div>
+    
+    <section class="container" style="padding: 4rem 0;">
+      <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 4rem; align-items: center; margin-bottom: 4rem;">
+        <div>
+          <h2>Our Story</h2>
+          <p>Prime Home Improvement was founded in 2008 by master carpenter Mike Reynolds with a simple mission: provide quality home improvements with honesty and integrity. What started as a one-man operation has grown into Milwaukee's most trusted renovation company.</p>
+          <p>Today, we're a team of 25+ skilled professionals including licensed electricians, plumbers, carpenters, and designers. We've completed over 500 projects and earned countless 5-star reviews from happy homeowners.</p>
+          <p>Our commitment remains the same: treat every home like it's our own and deliver exceptional results every time.</p>
+        </div>
+        <div>
+          <img src="https://placehold.co/600x400/0b4f6c/white?text=Prime+Home+Team" alt="Prime Home Team" style="width: 100%; border-radius: 24px; box-shadow: var(--shadow-lg);">
+        </div>
+      </div>
+      
+      <div style="margin: 4rem 0;">
+        <h2 style="text-align: center;">Our Team</h2>
+        <div class="team-grid">
+          <div class="card" style="text-align: center;">
+            <img src="https://placehold.co/200x200/0b4f6c/white?text=Mike" alt="Mike Reynolds" style="width: 150px; height: 150px; border-radius: 50%; margin: 0 auto 1rem; display: block;">
+            <h3>Mike Reynolds</h3>
+            <p style="color: var(--primary);">Founder & Master Carpenter</p>
+            <p>25+ years experience, licensed contractor</p>
+          </div>
+          
+          <div class="card" style="text-align: center;">
+            <img src="https://placehold.co/200x200/2a9d8f/white?text=Lisa" alt="Lisa Thompson" style="width: 150px; height: 150px; border-radius: 50%; margin: 0 auto 1rem; display: block;">
+            <h3>Lisa Thompson</h3>
+            <p style="color: var(--primary);">Lead Designer</p>
+            <p>Interior design specialist, NKBA member</p>
+          </div>
+          
+          <div class="card" style="text-align: center;">
+            <img src="https://placehold.co/200x200/0b4f6c/white?text=Eric" alt="Eric Martinez" style="width: 150px; height: 150px; border-radius: 50%; margin: 0 auto 1rem; display: block;">
+            <h3>Eric Martinez</h3>
+            <p style="color: var(--primary);">Master Electrician</p>
+            <p>Licensed electrician, 15 years experience</p>
+          </div>
+          
+          <div class="card" style="text-align: center;">
+            <img src="https://placehold.co/200x200/2a9d8f/white?text=Sarah" alt="Sarah Chen" style="width: 150px; height: 150px; border-radius: 50%; margin: 0 auto 1rem; display: block;">
+            <h3>Sarah Chen</h3>
+            <p style="color: var(--primary);">Master Plumber</p>
+            <p>Licensed plumber, 12 years experience</p>
+          </div>
+        </div>
+      </div>
+      
+      <div style="margin: 4rem 0;">
+        <h2 style="text-align: center;">Certifications & Awards</h2>
+        <div class="features-grid" style="grid-template-columns: repeat(4, 1fr);">
+          <div class="feature-item">
+            <div class="feature-icon"><i class="fas fa-certificate"></i></div>
+            <h4>EPA Lead-Safe</h4>
+          </div>
+          <div class="feature-item">
+            <div class="feature-icon"><i class="fas fa-award"></i></div>
+            <h4>BBB A+ Rating</h4>
+          </div>
+          <div class="feature-item">
+            <div class="feature-icon"><i class="fas fa-trophy"></i></div>
+            <h4>NKBA Member</h4>
+          </div>
+          <div class="feature-item">
+            <div class="feature-icon"><i class="fas fa-shield"></i></div>
+            <h4>Fully Insured</h4>
+          </div>
+        </div>
+      </div>
+      
+      <div style="background: var(--gray-bg); padding: 3rem; border-radius: 24px;">
+        <h2 style="text-align: center;">Our Mission</h2>
+        <p style="text-align: center; font-size: 1.2rem; max-width: 800px; margin: 0 auto;">To transform houses into dream homes through exceptional craftsmanship, transparent communication, and unwavering commitment to customer satisfaction.</p>
+      </div>
+    </section>
   </div>
-</section>
 
-<!-- FOOTER -->
-<footer class="footer">
-  <div class="container footer-inner">
-    <div><h4 style="color:white;">Prime Home</h4><p>Milwaukee's trusted home improvement crew.</p></div>
-    <div><h4>Services</h4>Renovation · Kitchen · Bath · Flooring · Electrical · Plumbing</div>
-    <div><h4>Contact</h4>hello@primehomeimprovement.com<br>(414) 555-1200</div>
-    <div><h4>Follow</h4><i class="fab fa-facebook"></i> <i class="fab fa-instagram"></i></div>
+  <!-- Testimonials Page (hidden by default) -->
+  <div id="testimonials-page" style="display: none;">
+    <div class="page-header">
+      <div class="container">
+        <h1>Customer Testimonials</h1>
+        <p>Hear what our clients have to say about their experience</p>
+      </div>
+    </div>
+    
+    <div class="breadcrumbs">
+      <div class="container">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li>Testimonials</li>
+        </ul>
+      </div>
+    </div>
+    
+    <section class="container" style="padding: 4rem 0;">
+      <div class="testimonials-grid">
+        <!-- 6 testimonials -->
+        <div class="testimonial-card">
+          <div class="testimonial-rating">★★★★★</div>
+          <p>"Prime Home did an incredible job on our kitchen renovation. The team was professional, communicative, and the workmanship is top-notch. We love our new kitchen!"</p>
+          <div class="testimonial-author">
+            <div class="author-avatar">JD</div>
+            <div><strong>James & Diane Miller</strong><br>Brookfield, WI</div>
+          </div>
+        </div>
+        
+        <div class="testimonial-card">
+          <div class="testimonial-rating">★★★★★</div>
+          <p>"Had a plumbing emergency on a Sunday and they came out within the hour. Fair price and fixed the issue quickly. These guys are lifesavers!"</p>
+          <div class="testimonial-author">
+            <div class="author-avatar">MT</div>
+            <div><strong>Maria Thompson</strong><br>Milwaukee, WI</div>
+          </div>
+        </div>
+        
+        <div class="testimonial-card">
+          <div class="testimonial-rating">★★★★★</div>
+          <p>"Our bathroom remodel exceeded all expectations. The attention to detail is amazing. We'll definitely use them for our next project."</p>
+          <div class="testimonial-author">
+            <div class="author-avatar">RK</div>
+            <div><strong>Robert & Karen Smith</strong><br>Wauwatosa, WI</div>
+          </div>
+        </div>
+        
+        <div class="testimonial-card">
+          <div class="testimonial-rating">★★★★★</div>
+          <p>"They installed new hardwood floors throughout our home. Beautiful work, clean, and completed ahead of schedule. Highly recommend!"</p>
+          <div class="testimonial-author">
+            <div class="author-avatar">PW</div>
+            <div><strong>Patricia Williams</strong><br>Franklin, WI</div>
+          </div>
+        </div>
+        
+        <div class="testimonial-card">
+          <div class="testimonial-rating">★★★★★</div>
+          <p>"Mike and his team are true professionals. They helped us with a complete home renovation and the results are stunning. Great communication throughout."</p>
+          <div class="testimonial-author">
+            <div class="author-avatar">TB</div>
+            <div><strong>Thomas Brown</strong><br>Oak Creek, WI</div>
+          </div>
+        </div>
+        
+        <div class="testimonial-card">
+          <div class="testimonial-rating">★★★★★</div>
+          <p>"Electrical panel upgrade was done quickly and safely. They explained everything and the price was very reasonable. Will use again."</p>
+          <div class="testimonial-author">
+            <div class="author-avatar">SG</div>
+            <div><strong>Susan Garcia</strong><br>Greenfield, WI</div>
+          </div>
+        </div>
+      </div>
+    </section>
   </div>
-  <div class="container" style="text-align:center; padding-top:2rem;">© 2025 Prime Home Improvement – All rights reserved.</div>
-</footer>
 
-<!-- dummy JS for mobile menu (production would use toggle) -->
-<script>
-  (function() {
-    // just a stub to satisfy interactivity, but keep fast
-    document.querySelector('.mobile-menu')?.addEventListener('click', ()=> alert('Navigation menu (mobile) – would show links in production'));
-    // prevent form submit refresh for demo
-    document.querySelector('#quote-form')?.addEventListener('submit', e => { e.preventDefault(); alert('Quote request sent (demo) – thank you!'); });
-  })();
-</script>
-<!-- Note: All images from placehold.co – fast, no external weight. SEO headings, microdata, and local keywords embedded throughout. -->
+  <!-- Contact Page (hidden by default) -->
+  <div id="contact-page" style="display: none;">
+    <div class="page-header">
+      <div class="container">
+        <h1>Contact Us</h1>
+        <p>Get your free quote today - we're here to help</p>
+      </div>
+    </div>
+    
+    <div class="breadcrumbs">
+      <div class="container">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li>Contact</li>
+        </ul>
+      </div>
+    </div>
+    
+    <section class="container" style="padding: 4rem 0;">
+      <div class="contact-grid">
+        <div>
+          <div class="contact-form" id="quote">
+            <h3 style="margin-bottom: 2rem;">Request a Free Quote</h3>
+            <div class="success-message" id="successMessage">Thank you! We'll contact you within 24 hours.</div>
+            <div class="error-message" id="errorMessage">Please fill all required fields.</div>
+            
+            <form id="quoteForm" onsubmit="handleSubmit(event)">
+              <div class="form-group">
+                <label for="name">Full Name *</label>
+                <input type="text" id="name" required placeholder="John Doe">
+              </div>
+              
+              <div class="form-group">
+                <label for="email">Email *</label>
+                <input type="email" id="email" required placeholder="john@example.com">
+              </div>
+              
+              <div class="form-group">
+                <label for="phone">Phone *</label>
+                <input type="tel" id="phone" required placeholder="(414) 555-1234">
+              </div>
+              
+              <div class="form-group">
+                <label for="service">Service Interested In</label>
+                <select id="service">
+                  <option>Home Renovation</option>
+                  <option>Kitchen Remodeling</option>
+                  <option>Bathroom Remodeling</option>
+                  <option>Flooring Installation</option>
+                  <option>Electrical Repairs</option>
+                  <option>Plumbing Repairs</option>
+                  <option>Other</option>
+                </select>
+              </div>
+              
+              <div class="form-group">
+                <label for="message">Project Details</label>
+                <textarea id="message" rows="4" placeholder="Tell us about your project..."></textarea>
+              </div>
+              
+              <button type="submit" class="btn" style="width: 100%;" id="submitBtn">
+                <span id="btnText">Send Request</span>
+                <span id="btnLoader" class="loading" style="display: none;"></span>
+              </button>
+            </form>
+          </div>
+        </div>
+        
+        <div>
+          <div class="contact-info">
+            <h3 style="margin-bottom: 2rem;">Contact Information</h3>
+            
+            <div class="info-item">
+              <i class="fas fa-phone"></i>
+              <div>
+                <h4>Phone</h4>
+                <p><a href="tel:+14145551200" style="color: var(--text-dark); text-decoration: none;">(414) 555-1200</a></p>
+                <p>Emergency: (414) 555-1299</p>
+              </div>
+            </div>
+            
+            <div class="info-item">
+              <i class="fas fa-envelope"></i>
+              <div>
+                <h4>Email</h4>
+                <p><a href="mailto:hello@primehomeimprovement.com" style="color: var(--text-dark); text-decoration: none;">hello@primehomeimprovement.com</a></p>
+                <p>estimates@primehomeimprovement.com</p>
+              </div>
+            </div>
+            
+            <div class="info-item">
+              <i class="fas fa-map-marker-alt"></i>
+              <div>
+                <h4>Office</h4>
+                <p>7312 W Greenfield Ave<br>Milwaukee, WI 53214</p>
+              </div>
+            </div>
+            
+            <div style="margin-top: 2rem;">
+              <h4>Business Hours</h4>
+              <div class="hours-grid">
+                <div class="hours-row"><span>Monday - Friday</span> <span>8:00 AM - 6:00 PM</span></div>
+                <div class="hours-row"><span>Saturday</span> <span>9:00 AM - 2:00 PM</span></div>
+                <div class="hours-row"><span>Sunday</span> <span>Closed</span></div>
+                <div class="hours-row"><span>Emergency</span> <span>24/7 available</span></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      
+      <div class="map-placeholder" style="margin-top: 3rem; height: 400px;">
+        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2916.5!2d-88.0!3d43.0!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zNDPCsDAwJzAwLjAiTiA4OMKwMDAnMDAuMCJX!5e0!3m2!1sen!2sus!4v1234567890" 
+          width="100%" height="100%" style="border:0; border-radius: 24px;" allowfullscreen="" loading="lazy">
+        </iframe>
+      </div>
+    </section>
+  </div>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div class="footer-col">
+        <h4>Prime Home Improvement</h4>
+        <p>Milwaukee's trusted home improvement contractor since 2008. Quality renovations, repairs, and installations.</p>
+        <div class="social-links">
+          <a href="#"><i class="fab fa-facebook-f"></i></a>
+          <a href="#"><i class="fab fa-instagram"></i></a>
+          <a href="#"><i class="fab fa-linkedin-in"></i></a>
+          <a href="#"><i class="fab fa-pinterest"></i></a>
+        </div>
+      </div>
+      
+      <div class="footer-col">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="projects.html">Projects</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="testimonials.html">Testimonials</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      
+      <div class="footer-col">
+        <h4>Our Services</h4>
+        <ul>
+          <li><a href="services.html#renovation">Home Renovation</a></li>
+          <li><a href="services.html#kitchen">Kitchen Remodeling</a></li>
+          <li><a href="services.html#bathroom">Bathroom Remodeling</a></li>
+          <li><a href="services.html#flooring">Flooring Installation</a></li>
+          <li><a href="services.html#electrical">Electrical Repairs</a></li>
+          <li><a href="services.html#plumbing">Plumbing Repairs</a></li>
+        </ul>
+      </div>
+      
+      <div class="footer-col">
+        <h4>Contact Info</h4>
+        <ul>
+          <li><i class="fas fa-phone"></i> (414) 555-1200</li>
+          <li><i class="fas fa-envelope"></i> hello@primehome.com</li>
+          <li><i class="fas fa-map-marker-alt"></i> 7312 W Greenfield Ave, Milwaukee</li>
+        </ul>
+      </div>
+    </div>
+    
+    <div class="container footer-bottom">
+      <p>&copy; 2025 Prime Home Improvement. All rights reserved. | <a href="#" style="color: #94a3b8;">Privacy Policy</a> | <a href="#" style="color: #94a3b8;">Terms of Service</a></p>
+    </div>
+  </footer>
+
+  <script>
+    // Page Navigation
+    function showPage(pageId) {
+      // Hide all pages
+      document.getElementById('home-page').style.display = 'none';
+      document.getElementById('services-page').style.display = 'none';
+      document.getElementById('projects-page').style.display = 'none';
+      document.getElementById('about-page').style.display = 'none';
+      document.getElementById('testimonials-page').style.display = 'none';
+      document.getElementById('contact-page').style.display = 'none';
+      
+      // Show selected page
+      document.getElementById(pageId).style.display = 'block';
+      
+      // Update active nav link
+      document.querySelectorAll('.nav-links a, .mobile-nav-links a').forEach(link => {
+        link.classList.remove('active');
+      });
+      
+      // Scroll to top
+      window.scrollTo(0, 0);
+    }
+    
+    // Handle navigation clicks
+    document.querySelectorAll('.nav-links a, .mobile-nav-links a').forEach(link => {
+      link.addEventListener('click', function(e) {
+        e.preventDefault();
+        const href = this.getAttribute('href');
+        
+        if (href === 'index.html') {
+          showPage('home-page');
+          history.pushState(null, '', '/');
+        } else if (href === 'services.html') {
+          showPage('services-page');
+          history.pushState(null, '', '/services');
+        } else if (href === 'projects.html') {
+          showPage('projects-page');
+          history.pushState(null, '', '/projects');
+        } else if (href === 'about.html') {
+          showPage('about-page');
+          history.pushState(null, '', '/about');
+        } else if (href === 'testimonials.html') {
+          showPage('testimonials-page');
+          history.pushState(null, '', '/testimonials');
+        } else if (href === 'contact.html') {
+          showPage('contact-page');
+          history.pushState(null, '', '/contact');
+        } else if (href.includes('#')) {
+          // Handle anchor links
+          const page = href.split('.')[0];
+          const anchor = href.split('#')[1];
+          showPage(page + '-page');
+          setTimeout(() => {
+            document.getElementById(anchor)?.scrollIntoView({ behavior: 'smooth' });
+          }, 100);
+        }
+        
+        // Close mobile menu if open
+        document.getElementById('mobileMenu').classList.remove('active');
+      });
+    });
+    
+    // Handle browser back/forward
+    window.addEventListener('popstate', function() {
+      const path = window.location.pathname;
+      if (path === '/' || path === '/index.html') {
+        showPage('home-page');
+      } else if (path === '/services') {
+        showPage('services-page');
+      } else if (path === '/projects') {
+        showPage('projects-page');
+      } else if (path === '/about') {
+        showPage('about-page');
+      } else if (path === '/testimonials') {
+        showPage('testimonials-page');
+      } else if (path === '/contact') {
+        showPage('contact-page');
+      }
+    });
+    
+    // Mobile menu toggle
+    function toggleMobileMenu() {
+      const menu = document.getElementById('mobileMenu');
+      menu.classList.toggle('active');
+    }
+    
+    // Form submission
+    function handleSubmit(event) {
+      event.preventDefault();
+      
+      const name = document.getElementById('name').value;
+      const email = document.getElementById('email').value;
+      const phone = document.getElementById('phone').value;
+      
+      if (!name || !email || !phone) {
+        document.getElementById('errorMessage').classList.add('show');
+        setTimeout(() => {
+          document.getElementById('errorMessage').classList.remove('show');
+        }, 3000);
+        return;
+      }
+      
+      // Show loading
+      document.getElementById('btnText').style.display = 'none';
+      document.getElementById('btnLoader').style.display = 'inline-block';
+      document.getElementById('submitBtn').disabled = true;
+      
+      // Simulate form submission
+      setTimeout(() => {
+        document.getElementById('btnText').style.display = 'inline';
+        document.getElementById('btnLoader').style.display = 'none';
+        document.getElementById('submitBtn').disabled = false;
+        
+        document.getElementById('successMessage').classList.add('show');
+        document.getElementById('quoteForm').reset();
+        
+        setTimeout(() => {
+          document.getElementById('successMessage').classList.remove('show');
+        }, 5000);
+      }, 1500);
+    }
+    
+    // Handle hash navigation on load
+    window.addEventListener('load', function() {
+      const hash = window.location.hash;
+      if (hash === '#quote') {
+        showPage('contact-page');
+        setTimeout(() => {
+          document.getElementById('quote')?.scrollIntoView({ behavior: 'smooth' });
+        }, 100);
+      }
+    });
+    
+    // Service page anchor navigation
+    document.querySelectorAll('a[href^="services.html#"]').forEach(link => {
+      link.addEventListener('click', function(e) {
+        e.preventDefault();
+        const anchor = this.getAttribute('href').split('#')[1];
+        showPage('services-page');
+        setTimeout(() => {
+          document.getElementById(anchor)?.scrollIntoView({ behavior: 'smooth' });
+        }, 100);
+      });
+    });
+  </script>
 </body>
 </html>
